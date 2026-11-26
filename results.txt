@@ -1,0 +1,13 @@
+Class counts: Counter({'unacc': 1210, 'acc': 384, 'good': 69, 'vgood': 65})
+Baseline accuracy 0.8217592592592593 macro F1 0.539906507970629 balanced accuracy 0.527220995202097
+Confusion matrix: [[1152, 54, 4, 0], [144, 230, 10, 0], [0, 39, 30, 0], [0, 13, 44, 8]]
+Class, precision, recall, F1: [('unacc', 0.8888888888888888, 0.9520661157024793, 0.9193934557063048), ('acc', 0.6845238095238095, 0.5989583333333334, 0.638888888888889), ('good', 0.3409090909090909, 0.43478260869565216, 0.38216560509554137), ('vgood', 1.0, 0.12307692307692308, 0.21917808219178084)]
+False acceptance: 58
+False rejection: 144
+Hierarchical accuracy 0.8559027777777778 macro F1 0.7717348867918261 balanced accuracy 0.735127508361204
+Confusion matrix: [[1210, 0, 0, 0], [197, 168, 19, 0], [12, 0, 57, 0], [5, 12, 4, 44]]
+Class, precision, recall, F1: [('unacc', 0.8497191011235955, 1.0, 0.9187547456340166), ('acc', 0.9333333333333333, 0.4375, 0.5957446808510638), ('good', 0.7125, 0.8260869565217391, 0.7651006711409397), ('vgood', 1.0, 0.676923076923077, 0.8073394495412844)]
+False acceptance: 0
+False rejection: 214
+Baseline only correct: 149
+Hierarchical only correct: 208
